@@ -18,7 +18,9 @@ import html, math, pathlib
 QR_URL = "https://apalpan.github.io/aecode-pitch-vc/"   # destino del QR del cierre (editable)
 
 def esc(s): return html.escape(str(s))
-def _a(s):  return html.escape(str(s), quote=True)
+# _a(): para atributos (data-tip, alt, etc.). Convierte entidades a su carácter real
+# y luego escapa solo &,<,>," -> así los tooltips muestran ·, →, − y no "&middot;".
+def _a(s):  return html.escape(html.unescape(str(s)), quote=True)
 
 # =========================================================================
 #  HELPERS DE CONTENIDO
@@ -816,6 +818,8 @@ body{background:#05060f;color:#fff;overflow:hidden;font-family:Manrope,"Plus Jak
 .layout-close .slide-mark,.layout-brand .slide-mark,.layout-cover .slide-mark{display:none}
 .cover-stats{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:6px;font-size:15px;color:var(--muted)}
 .cover-stats span{display:inline-flex;gap:7px;align-items:baseline} .cover-stats b{color:var(--fg);font-weight:800;font-size:18px} .cover-stats i{font-style:normal;color:var(--accent3);font-weight:800}
+.layout-cover{gap:16px} .layout-cover .s-title{font-size:clamp(30px,3.6vw,46px);max-width:25ch}
+.layout-cover .eqs{gap:10px} .layout-cover .eq{font-size:clamp(17px,2.1vw,25px)}
 .close-cta{font-weight:800;font-size:clamp(24px,3vw,38px);color:var(--fg);letter-spacing:-.01em}
 .close-cta::before{content:"";display:inline-block;width:34px;height:3px;background:var(--grad);border-radius:3px;vertical-align:middle;margin-right:16px}
 .close-row{display:flex;align-items:center;gap:34px;margin-top:8px}
