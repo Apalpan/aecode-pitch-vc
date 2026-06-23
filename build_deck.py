@@ -361,8 +361,8 @@ S("light","Mercado","tss",f"""
 """,
 "Nuestro mercado inicial es la formación digital especializada para construcción en Latinoamérica. Estimamos un TAM de 360 millones de dólares, un SAM de 87.5 millones y una meta de capturar 2.5 millones en tres años: menos del 3% del mercado servible. No necesitamos dominar el mercado, basta una vertical con alto dolor.")
 
-# 09 · MODELO B2C2B -------------------------------------------------------
-S("dark","Modelo B2C2B","b2c2b",f"""
+# 09 · MODELO B2B2C -------------------------------------------------------
+S("dark","Modelo B2B2C","b2c2b",f"""
   {title('Profesional adopta. Empresa escala. <span class="grad">Proyecto mejora.</span>')}
   <div class="b2flow reveal">
     <div class="b2step"><span class="b2n">1</span><b>B2C</b><small>El profesional adopta</small></div>
@@ -371,11 +371,11 @@ S("dark","Modelo B2C2B","b2c2b",f"""
     <i class="b2arr">&rarr;</i>
     <div class="b2step"><span class="b2n">3</span><b>B2B</b><small>La empresa escala</small></div>
     <i class="b2arr">&rarr;</i>
-    <div class="b2step b2win"><b>B2C2B</b><small>Proyecto mejora &middot; todo el enfoque</small></div>
+    <div class="b2step b2win"><b>B2B2C</b><small>Proyecto mejora &middot; todo el enfoque</small></div>
   </div>
   {lead('Empezamos con el profesional y construimos adopci&oacute;n. Cuando aplica lo aprendido, la empresa ve valor y lo escala a equipos. Pasamos de <b>adquisici&oacute;n individual a expansi&oacute;n empresarial</b>.')}
 """,
-"Nuestro modelo empieza con el profesional: comunidad, confianza y adopción con personas que ya quieren mejorar. Cuando aplican lo aprendido, la empresa ve valor y lo escala a equipos. Pasamos de adquisición individual a expansión empresarial y, finalmente, a mejores proyectos. El B2C2B es todo el enfoque.")
+"Nuestro modelo empieza con el profesional: comunidad, confianza y adopción con personas que ya quieren mejorar. Cuando aplican lo aprendido, la empresa ve valor y lo escala a equipos. Pasamos de adquisición individual a expansión empresarial y, finalmente, a mejores proyectos. El B2B2C es todo el enfoque.")
 
 # 10 · MODELO DE NEGOCIO --------------------------------------------------
 S("dark","Modelo de negocio","blocks",f"""
@@ -536,14 +536,14 @@ S("dark","Equipo","team",f"""
 S("dark","Ask","ask",f"""
   {title('US$125K para <span class="grad">escalar lo validado</span>')}
   <div class="ask-grid reveal">
-    <div class="ask-left">{donut([("IA + plataforma",60,"#6D70F9"),("Growth B2C2B / LATAM",30,"#17B14E"),("Microlearning on-demand",10,"#4465EE")])}</div>
+    <div class="ask-left">{donut([("IA + plataforma",60,"#6D70F9"),("Growth B2B2C / LATAM",30,"#17B14E"),("Microlearning on-demand",10,"#4465EE")])}</div>
     <div class="ask-right">
-      {bullets(["<b>60%</b> &mdash; IA + plataforma","<b>30%</b> &mdash; growth B2C2B + expansi&oacute;n LATAM","<b>10%</b> &mdash; microlearning on-demand"])}
+      {bullets(["<b>60%</b> &mdash; IA + plataforma","<b>30%</b> &mdash; growth B2B2C + expansi&oacute;n LATAM","<b>10%</b> &mdash; microlearning on-demand"])}
       <div class="ask-note reveal">El capital no financia una idea: financia convertir una <b>operaci&oacute;n validada</b> en una <b>plataforma escalable</b>.</div>
     </div>
   </div>
 """,
-"Buscamos 125 mil dólares. 60% a IA y plataforma, 30% a growth B2C2B y expansión LATAM, 10% a producción de contenido microlearning y on-demand. El capital no financia una idea: financia convertir una operación validada en una plataforma escalable.")
+"Buscamos 125 mil dólares. 60% a IA y plataforma, 30% a growth B2B2C y expansión LATAM, 10% a producción de contenido microlearning y on-demand. El capital no financia una idea: financia convertir una operación validada en una plataforma escalable.")
 
 # 19 · CIERRE -------------------------------------------------------------
 S("dark","Cierre","close",f"""
@@ -629,13 +629,13 @@ S("dark","Uso de fondos","funds",f"""
     <div class="fund fund-violet"><div class="fund-pct">60%</div><div class="fund-amt">US$75K</div>
       <div class="fund-k">IA + plataforma</div><div class="fund-d">Motor adaptativo, multiagente, app y datos.</div></div>
     <div class="fund fund-green"><div class="fund-pct">30%</div><div class="fund-amt">US$37.5K</div>
-      <div class="fund-k">Growth B2C2B + LATAM</div><div class="fund-d">Adquisici&oacute;n, alianzas y expansi&oacute;n regional.</div></div>
+      <div class="fund-k">Growth B2B2C + LATAM</div><div class="fund-d">Adquisici&oacute;n, alianzas y expansi&oacute;n regional.</div></div>
     <div class="fund fund-blue"><div class="fund-pct">10%</div><div class="fund-amt">US$12.5K</div>
       <div class="fund-k">Microlearning on-demand</div><div class="fund-d">Producci&oacute;n de contenido escalable.</div></div>
   </div>
   {lead('Objetivo del capital: pasar de <b>40% a ~62%</b> de revenue en B2B + On-demand y sostener el camino a <b>US$420K en 2027</b>.')}
 """,
-"El uso de fondos: del total de 125 mil, el 60 por ciento —75 mil— va a IA y plataforma: motor adaptativo, sistema multiagente, app y datos. El 30 por ciento —37.500— a growth B2C2B y expansión LATAM: adquisición, alianzas y región. Y el 10 por ciento —12.500— a producción de contenido on-demand. El objetivo es subir el revenue escalable de 40 a casi 62 por ciento y sostener el camino a 420 mil en 2027.")
+"El uso de fondos: del total de 125 mil, el 60 por ciento —75 mil— va a IA y plataforma: motor adaptativo, sistema multiagente, app y datos. El 30 por ciento —37.500— a growth B2B2C y expansión LATAM: adquisición, alianzas y región. Y el 10 por ciento —12.500— a producción de contenido on-demand. El objetivo es subir el revenue escalable de 40 a casi 62 por ciento y sostener el camino a 420 mil en 2027.")
 
 # 24 · SAFE ---------------------------------------------------------------
 S("light","SAFE / Ronda","terms",f"""
@@ -681,12 +681,12 @@ S("light","Riesgos","risk",f"""
   {title('Riesgos &amp; <span class="grad">mitigaciones</span>')}
   {riskgrid([
     ("Dependencia de B2C Live (caja transaccional).","Mix hacia B2B + On-demand; el plan ya mueve de 40% a 62%."),
-    ("Ciclo de venta B2B m&aacute;s largo.","Entrada v&iacute;a B2C2B: el profesional abre la puerta a la empresa."),
+    ("Ciclo de venta B2B m&aacute;s largo.","Entrada v&iacute;a B2B2C: el profesional abre la puerta a la empresa."),
     ("Ejecuci&oacute;n del motor de IA.","Contenido ya validado + 200 expertos; IA sobre base existente."),
     ("Competencia de plataformas horizontales.","Profundidad vertical AEC + comunidad: foso dif&iacute;cil de copiar."),
   ])}
 """,
-"Los principales riesgos y cómo los abordamos. Primero, dependencia del B2C Live: lo mitigamos moviendo el mix hacia B2B y On-demand, ya pasamos de 40 a 62 por ciento en el plan. Segundo, el ciclo de venta B2B más largo: lo acortamos con el modelo B2C2B, donde el profesional abre la puerta de la empresa. Tercero, la ejecución del motor de IA: partimos de contenido ya validado y 200 expertos. Cuarto, la competencia horizontal: nuestro foso es la profundidad vertical AEC más la comunidad.")
+"Los principales riesgos y cómo los abordamos. Primero, dependencia del B2C Live: lo mitigamos moviendo el mix hacia B2B y On-demand, ya pasamos de 40 a 62 por ciento en el plan. Segundo, el ciclo de venta B2B más largo: lo acortamos con el modelo B2B2C, donde el profesional abre la puerta de la empresa. Tercero, la ejecución del motor de IA: partimos de contenido ya validado y 200 expertos. Cuarto, la competencia horizontal: nuestro foso es la profundidad vertical AEC más la comunidad.")
 
 # 27 · PIPELINE B2B -------------------------------------------------------
 S("light","Pipeline B2B","pipe",f"""
@@ -1281,7 +1281,7 @@ SVG_DEFS = ('<svg width="0" height="0" style="position:absolute"><defs>'
 HTML=f"""<!DOCTYPE html><html lang="es"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AECODE · Pitch Deck VC / Demo Day</title>
-<meta name="description" content="AECODE — pitch de inversión: acelera la adopción tecnológica en construcción. Métricas, modelo B2C2B, escalabilidad y uso de fondos.">
+<meta name="description" content="AECODE — pitch de inversión: acelera la adopción tecnológica en construcción. Métricas, modelo B2B2C, escalabilidad y uso de fondos.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body>

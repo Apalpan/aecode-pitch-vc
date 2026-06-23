@@ -47,7 +47,7 @@ Edita el contenido, los datos o las gráficas en `build_deck.py` y vuelve a corr
 ## Estructura del deck
 
 **Pitch (21 slides):** Hook · Oportunidad · Por qué ahora · Problema · Dolor · Solución ·
-Producto · Innovación IA · Mercado · Modelo B2C2B · Modelo de negocio · Tracción ·
+Producto · Innovación IA · Mercado · Modelo B2B2C · Modelo de negocio · Tracción ·
 Comunidad y validación · Go To Market · NSM · Diferenciación · Roadmap · Escalabilidad ·
 Equipo · Ask · Cierre.
 
